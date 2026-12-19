@@ -1,0 +1,28 @@
+use std;
+
+let G:i32 = 23 % 7;
+
+fn print_line(v:i32) {
+    std::putint(v);
+    std::putch(10);
+}
+
+fn main() -> i32 {
+    print_line(17 % 5);
+    print_line(20 + 17 % 5 * 3);
+
+    let sum:i32 = 0;
+    let i:i32 = 0;
+    while i < 10 {
+        if (i % 2) == 1 {
+            sum = sum + i;
+        }
+        i = i + 1;
+    }
+    print_line(sum);
+
+    let neg:i32 = 0 - 17;
+    print_line(neg % 5);
+    print_line(G);
+    return 0;
+}
